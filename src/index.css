@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* RTL Support */
+[dir="rtl"] .space-x-6 > * + * {
+  margin-left: 0;
+  margin-right: 1.5rem;
+}
+
+[dir="rtl"] .space-x-6 {
+  direction: rtl;
+}
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="ltr"] {
+  text-align: left;
+}
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right;
+}
+
+[dir="rtl"] .text-center {
+  text-align: center;
+}
+[dir="rtl"] button[type="submit"] {
+  direction: rtl;
+}

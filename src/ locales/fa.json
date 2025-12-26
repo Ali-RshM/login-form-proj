@@ -1,0 +1,27 @@
+{
+  "login": {
+    "title": "ورود به حساب کاربری",
+    "username": "نام کاربری",
+    "password": "رمز عبور",
+    "submit": "ورود",
+    "loading": "در حال ورود...",
+    "notMember": "عضو نیستید؟",
+    "signUp": "ثبت نام"
+  },
+  "errors": {
+    "username_min": "نام کاربری حداقل باید ۳ کاراکتر باشد",
+    "password_min": "رمز عبور حداقل باید ۴ کاراکتر باشد",
+    "loginFailed": "ورود ناموفق",
+    "tryAgain": "تلاش مجدد",
+    "invalidCredentials": "نام کاربری یا رمز عبور نامعتبر"
+  },
+  "language": {
+    "fa": "فارسی",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "dashboard": {
+    "welcome": "خوش آمدید به داشبورد!",
+    "logout": "خروج"
+  }
+}

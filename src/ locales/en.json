@@ -1,0 +1,27 @@
+{
+  "login": {
+    "title": "Sign in to your account",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "loading": "Signing in...",
+    "notMember": "Not a member?",
+    "signUp": "Sign up"
+  },
+  "errors": {
+    "username_min": "Username must be at least 3 characters",
+    "password_min": "Password must be at least 4 characters",
+    "loginFailed": "Login Failed",
+    "tryAgain": "Try Again",
+    "invalidCredentials": "Invalid username or password"
+  },
+  "language": {
+    "fa": "فارسی",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "dashboard": {
+    "welcome": "Welcome To Dashboard!",
+    "logout": "Log Out"
+  }
+}
